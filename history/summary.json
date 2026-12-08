@@ -4,71 +4,79 @@
     "url": "https://vn.job.medrthub.com/",
     "icon": "https://icons.duckduckgo.com/ip3/vn.job.medrthub.com.ico",
     "slug": "medrt-web-prd",
-    "status": "up",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "status": "down",
+    "uptime": "99.99%",
+    "uptimeDay": "98.97%",
+    "uptimeWeek": "99.85%",
+    "uptimeMonth": "99.97%",
+    "uptimeYear": "99.99%",
     "time": 1145,
-    "timeDay": 1658,
+    "timeDay": 0,
     "timeWeek": 1564,
-    "timeMonth": 1087,
+    "timeMonth": 1094,
     "timeYear": 1145,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-08": 15
+    }
   },
   {
     "name": "medrt_api_prd",
     "url": "https://api.vn.job.medrthub.com/health",
     "icon": "https://icons.duckduckgo.com/ip3/api.vn.job.medrthub.com.ico",
     "slug": "medrt-api-prd",
-    "status": "up",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "status": "down",
+    "uptime": "99.99%",
+    "uptimeDay": "99.31%",
+    "uptimeWeek": "99.90%",
+    "uptimeMonth": "99.98%",
+    "uptimeYear": "99.99%",
     "time": 720,
-    "timeDay": 721,
+    "timeDay": 0,
     "timeWeek": 696,
-    "timeMonth": 676,
+    "timeMonth": 677,
     "timeYear": 720,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-08": 10
+    }
   },
   {
     "name": "medrt_management_prd",
     "url": "https://admin.vn.job.medrthub.com/",
     "icon": "https://icons.duckduckgo.com/ip3/admin.vn.job.medrthub.com.ico",
     "slug": "medrt-management-prd",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.65%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
     "time": 732,
-    "timeDay": 695,
+    "timeDay": 0,
     "timeWeek": 686,
-    "timeMonth": 753,
+    "timeMonth": 756,
     "timeYear": 732,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-08": 5
+    }
   },
   {
     "name": "medrt_institution_management_prd",
     "url": "https://organization.vn.job.medrthub.com/",
     "icon": "https://icons.duckduckgo.com/ip3/organization.vn.job.medrthub.com.ico",
     "slug": "medrt-institution-management-prd",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 697,
-    "timeDay": 734,
+    "timeDay": 0,
     "timeWeek": 691,
-    "timeMonth": 681,
+    "timeMonth": 682,
     "timeYear": 697,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-08": 0
+    }
   }
 ]
