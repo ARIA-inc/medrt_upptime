@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "98.88%",
     "uptimeYear": "99.75%",
-    "time": 1206,
-    "timeDay": 1364,
-    "timeWeek": 1578,
-    "timeMonth": 1481,
-    "timeYear": 1206,
+    "time": 1208,
+    "timeDay": 1524,
+    "timeWeek": 1582,
+    "timeMonth": 1503,
+    "timeYear": 1208,
     "dailyMinutesDown": {
       "2026-12-08": 492
     }
@@ -25,16 +25,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.vn.job.medrthub.com.ico",
     "slug": "medrt-api-prd",
     "status": "up",
-    "uptime": "99.75%",
+    "uptime": "99.76%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "98.89%",
-    "uptimeYear": "99.75%",
-    "time": 718,
-    "timeDay": 596,
-    "timeWeek": 704,
-    "timeMonth": 702,
-    "timeYear": 718,
+    "uptimeYear": "99.76%",
+    "time": 717,
+    "timeDay": 640,
+    "timeWeek": 696,
+    "timeMonth": 701,
+    "timeYear": 717,
     "dailyMinutesDown": {
       "2026-12-08": 487
     }
@@ -50,11 +50,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "98.90%",
     "uptimeYear": "99.76%",
-    "time": 748,
-    "timeDay": 601,
-    "timeWeek": 717,
-    "timeMonth": 809,
-    "timeYear": 748,
+    "time": 747,
+    "timeDay": 654,
+    "timeWeek": 707,
+    "timeMonth": 810,
+    "timeYear": 747,
     "dailyMinutesDown": {
       "2026-12-08": 482
     }
@@ -71,9 +71,9 @@
     "uptimeMonth": "98.91%",
     "uptimeYear": "99.76%",
     "time": 700,
-    "timeDay": 615,
-    "timeWeek": 712,
-    "timeMonth": 711,
+    "timeDay": 685,
+    "timeWeek": 717,
+    "timeMonth": 713,
     "timeYear": 700,
     "dailyMinutesDown": {
       "2026-12-08": 478
